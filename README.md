@@ -5,8 +5,10 @@ Official Homebrew tap for **[ServerPulse](https://3ar-soft.com/server-pulse/)** 
 ## Install
 
 ```bash
-brew install --cask agnitumus/tap/serverpulse
+brew install --cask 3ar-soft/tap/serverpulse
 ```
+
+*(On Homebrew 7+, run `brew trust 3ar-soft/tap` once if prompted.)*
 
 ## Upgrade
 

@@ -6,13 +6,11 @@ cask "serverpulse" do
          intel: "6208d14e1ee9a6746d78c4bc20e50b32d8df92525d22c179d2f2212c3b62bbd8"
 
   on_arm do
-    url "https://sp.3ar-soft.com/api/updates/download/ServerPulse-#{version}-macos-arm64.zip?asset=946791933",
-        verified: "sp.3ar-soft.com/"
+    url "https://sp.3ar-soft.com/api/updates/download/ServerPulse-#{version}-macos-arm64.zip?asset=946791933"
   end
 
   on_intel do
-    url "https://sp.3ar-soft.com/api/updates/download/ServerPulse-#{version}-macos-x64.zip?asset=946793292",
-        verified: "sp.3ar-soft.com/"
+    url "https://sp.3ar-soft.com/api/updates/download/ServerPulse-#{version}-macos-x64.zip?asset=946793292"
   end
 
   name "ServerPulse"
@@ -26,7 +24,7 @@ cask "serverpulse" do
     end
   end
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "ServerPulse.app"
 
